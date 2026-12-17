@@ -186,9 +186,9 @@ int main()
 {
     try
     {
-        const std::filesystem::path example_file_part1 = "input_example_part1.txt";
-        const std::filesystem::path example_file_part2 = "input_example_part2.txt";
-        const std::filesystem::path input_file = "input.txt";
+        const std::filesystem::path example_file_part1 = "../input_example_part1.txt";
+        const std::filesystem::path example_file_part2 = "../input_example_part2.txt";
+        const std::filesystem::path input_file = "../input.txt";
 
         std::cout << "=== input_example_part1.txt ===" << std::endl;
         std::cout << "=== Part 1 ===" << std::endl;

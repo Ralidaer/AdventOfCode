@@ -561,8 +561,8 @@ int main()
 {
     try
     {
-        const std::filesystem::path example_file = "input_example.txt";
-        const std::filesystem::path input_file = "input.txt";
+        const std::filesystem::path example_file = "../input_example.txt";
+        const std::filesystem::path input_file = "../input.txt";
 
         std::cout << "=== input_example.txt ===" << std::endl;
         std::cout << "=== Part 1 ===" << std::endl;

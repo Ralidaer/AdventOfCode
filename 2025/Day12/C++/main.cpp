@@ -473,8 +473,8 @@ int main()
 {
     try
     {
-        const std::filesystem::path example_file = "input_example.txt";
-        const std::filesystem::path input_file = "input.txt";
+        const std::filesystem::path example_file = "../input_example.txt";
+        const std::filesystem::path input_file = "../input.txt";
 
         std::cout << "=== Part 1: Present Fitting ===" << std::endl;
         std::cout << "--- input_example.txt ---" << std::endl;

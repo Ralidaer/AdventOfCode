@@ -19,21 +19,21 @@ numbers link to the puzzles and the answers are the ones for my input.
 
 ```text
 <year>/DayNN/
-├── main.cpp            C++ solution (2024, 2025)
-├── dayN.py             Python solution (some days of 2025)
-├── C++/main.cpp        C++ solution (2026)
-├── Rust/               Rust solution (2026, Cargo project)
+├── C++/main.cpp        C++ solution
+├── Python/dayN.py      Python solution (when available)
+├── Rust/               Rust solution (Cargo project, when available)
 ├── input.txt           puzzle input (not committed)
 └── input_example.txt   example from the puzzle (not committed)
 ```
 
 ## Running
 
-**C++ (2024, 2025)** reads `input_example.txt` and `input.txt` from the
-current folder:
+**C++ (2024, 2025)** reads `../input_example.txt` and `../input.txt`.
+Day 11 of 2025 uses `../input_example_part1.txt` and `../input_example_part2.txt`
+instead of a single example file.
 
 ```sh
-cd 2025/Day01
+cd 2025/Day01/C++
 g++ -std=c++17 -O2 main.cpp -o main && ./main
 ```
 
@@ -59,7 +59,7 @@ cargo test
 (`pip install numpy scipy "pulp<3"`):
 
 ```sh
-cd 2025/Day01
+cd 2025/Day01/Python
 python3 day1.py
 ```
 
@@ -84,24 +84,24 @@ python3 day1.py
 
 | Day | Solution | Part 1 | Part 2 |
 | :-: | :------- | -----: | -----: |
-| [1](https://adventofcode.com/2025/day/1) | [C++](2025/Day01/main.cpp) · [Python](2025/Day01/day1.py) | `1105` | `6599` |
-| [2](https://adventofcode.com/2025/day/2) | [C++](2025/Day02/main.cpp) · [Python](2025/Day02/day2.py) | `32976912643` | `54446379122` |
-| [3](https://adventofcode.com/2025/day/3) | [C++](2025/Day03/main.cpp) | `17244` | `171435596092638` |
-| [4](https://adventofcode.com/2025/day/4) | [C++](2025/Day04/main.cpp) | `1523` | `9290` |
-| [5](https://adventofcode.com/2025/day/5) | [C++](2025/Day05/main.cpp) | `868` | `354143734113772` |
-| [6](https://adventofcode.com/2025/day/6) | [C++](2025/Day06/main.cpp) | `5784380717354` | `7996218225744` |
-| [7](https://adventofcode.com/2025/day/7) | [C++](2025/Day07/main.cpp) | `1550` | `9897897326778` |
-| [8](https://adventofcode.com/2025/day/8) | [C++](2025/Day08/main.cpp) | `46398` | `8141888143` |
-| [9](https://adventofcode.com/2025/day/9) | [C++](2025/Day09/main.cpp) | `4769758290` | `1588990708` |
-| [10](https://adventofcode.com/2025/day/10) | [C++](2025/Day10/main.cpp) · [Python](2025/Day10/day10.py) | `466` | `17214`[^python] |
-| [11](https://adventofcode.com/2025/day/11) | [C++](2025/Day11/main.cpp) | `534` | `499645520864100` |
-| [12](https://adventofcode.com/2025/day/12) | [C++](2025/Day12/main.cpp) | `546` | — |
+| [1](https://adventofcode.com/2025/day/1) | [C++](2025/Day01/C++/main.cpp) · [Python](2025/Day01/Python/day1.py) | `1105` | `6599` |
+| [2](https://adventofcode.com/2025/day/2) | [C++](2025/Day02/C++/main.cpp) · [Python](2025/Day02/Python/day2.py) | `32976912643` | `54446379122` |
+| [3](https://adventofcode.com/2025/day/3) | [C++](2025/Day03/C++/main.cpp) | `17244` | `171435596092638` |
+| [4](https://adventofcode.com/2025/day/4) | [C++](2025/Day04/C++/main.cpp) | `1523` | `9290` |
+| [5](https://adventofcode.com/2025/day/5) | [C++](2025/Day05/C++/main.cpp) | `868` | `354143734113772` |
+| [6](https://adventofcode.com/2025/day/6) | [C++](2025/Day06/C++/main.cpp) | `5784380717354` | `7996218225744` |
+| [7](https://adventofcode.com/2025/day/7) | [C++](2025/Day07/C++/main.cpp) | `1550` | `9897897326778` |
+| [8](https://adventofcode.com/2025/day/8) | [C++](2025/Day08/C++/main.cpp) | `46398` | `8141888143` |
+| [9](https://adventofcode.com/2025/day/9) | [C++](2025/Day09/C++/main.cpp) | `4769758290` | `1588990708` |
+| [10](https://adventofcode.com/2025/day/10) | [C++](2025/Day10/C++/main.cpp) · [Python](2025/Day10/Python/day10.py) | `466` | `17214`[^python] |
+| [11](https://adventofcode.com/2025/day/11) | [C++](2025/Day11/C++/main.cpp) | `534` | `499645520864100` |
+| [12](https://adventofcode.com/2025/day/12) | [C++](2025/Day12/C++/main.cpp) | `546` | — |
 
 ## 2024
 
 | Day | Solution | Part 1 | Part 2 |
 | :-: | :------- | -----: | -----: |
-| [1](https://adventofcode.com/2024/day/1) | [C++](2024/Day01/main.cpp) | `765748` | `27732508` |
+| [1](https://adventofcode.com/2024/day/1) | [C++](2024/Day01/C++/main.cpp) | `765748` | `27732508` |
 
 [^python]: The C++ solution solves part 2 only for the example; the answer
     comes from the Python solution.

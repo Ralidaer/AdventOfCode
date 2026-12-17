@@ -227,10 +227,9 @@ def advent_of_code_2025_day2_part2(file_path: Path) -> int:
 def main():
     """Main entry point of the program."""
     try:
-        # Get the directory where this script is located
-        script_dir = Path(__file__).parent
-        example_file = script_dir / "input_example.txt"
-        input_file = script_dir / "input.txt"
+        day_dir = Path(__file__).resolve().parent.parent
+        example_file = day_dir / "input_example.txt"
+        input_file = day_dir / "input.txt"
         
         print("=== input_example.txt ===")
         print("=== Part 1 ===")

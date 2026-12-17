@@ -1,5 +1,6 @@
 import re
 from itertools import combinations
+from pathlib import Path
 import numpy as np
 from scipy.optimize import linprog
 import pulp
@@ -210,11 +211,9 @@ def advent_of_code_2025_day10_part2(filename):
     return total_presses
 
 if __name__ == "__main__":
-    import os
-    # Get the directory where this script is located
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    example_file = os.path.join(script_dir, "input_example.txt")
-    input_file = os.path.join(script_dir, "input.txt")
+    day_dir = Path(__file__).resolve().parent.parent
+    example_file = day_dir / "input_example.txt"
+    input_file = day_dir / "input.txt"
     
     print("=== input_example.txt ===")
     print("=== Part 1: Indicator Lights ===")
