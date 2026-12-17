@@ -1,2 +1,12 @@
+# Editor settings
 .vscode
+
+# Puzzle inputs
+input*.txt
+
+# Build artifacts
 *.exe
+*.o
+main
+target/
+__pycache__/
