@@ -5,6 +5,7 @@
 #include <sstream>
 #include <algorithm>
 #include <cmath>
+#include <climits>
 #include <chrono>
 #include <filesystem>
 #include <stdexcept>
