@@ -103,5 +103,11 @@ python3 day1.py
 | :-: | :------- | -----: | -----: |
 | [1](https://adventofcode.com/2024/day/1) | [C++](2024/Day01/C++/main.cpp) | `765748` | `27732508` |
 
+## License
+
+The solutions are licensed under the [MIT License](LICENSE). The puzzles, their
+text and the inputs belong to [Advent of Code](https://adventofcode.com/) and are
+not part of this repository.
+
 [^python]: The C++ solution solves part 2 only for the example; the answer
     comes from the Python solution.
